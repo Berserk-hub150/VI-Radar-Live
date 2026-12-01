@@ -1,4 +1,4 @@
-# VI Radar — Live edition
+# VI Radar Live — GTA 6 PC Tracker & GitHub Leaderboard
 
 Independent GTA VI community tracker. Public repository metadata, historic technical benchmarks, and published legal notices. No project code or game downloads are collected or linked.
 
@@ -18,3 +18,12 @@ The workflow collects at minute 17 and 47 each hour, commits the JSON history an
 
 ## Local testing
 `python3 -m http.server 8000` then open `http://localhost:8000`. `python3 scripts/update.py` collects metadata when Internet is available; optionally set `GITHUB_TOKEN` for higher API limits. Run `python3 -m unittest discover -s scripts` for offline collector tests.
+
+## Website and search discovery
+- [GTA 6 PC tracker](https://berserk-hub150.github.io/VI-Radar-Live/)
+- [PortWatch VI alternative and comparison](https://berserk-hub150.github.io/VI-Radar-Live/portwatch-vi-alternative/)
+- [GitHub leaderboard](https://berserk-hub150.github.io/VI-Radar-Live/leaderboard/)
+- [Repository takedown archive](https://berserk-hub150.github.io/VI-Radar-Live/archive/)
+- [XML sitemap](https://berserk-hub150.github.io/VI-Radar-Live/sitemap.xml)
+
+Static HTML snapshots are generated during each Pages deployment. Submit the sitemap in Google Search Console using the exact project URL prefix. The project-path robots.txt is informational on GitHub Pages; crawlers use the host-root robots.txt. No ranking or indexing guarantee.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://berserk-hub150.github.io/VI-Radar-Live/sitemap.xml
