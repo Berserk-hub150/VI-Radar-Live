@@ -27,3 +27,9 @@ The workflow collects at minute 17 and 47 each hour, commits the JSON history an
 - [XML sitemap](https://berserk-hub150.github.io/VI-Radar-Live/sitemap.xml)
 
 Static HTML snapshots are generated during each Pages deployment. Submit the sitemap in Google Search Console using the exact project URL prefix. The project-path robots.txt is informational on GitHub Pages; crawlers use the host-root robots.txt. No ranking or indexing guarantee.
+
+## GTA 6 PC porting guides
+- [English porting tracker](https://berserk-hub150.github.io/VI-Radar-Live/gta-6-pc-porting/)
+- [GTA 6 PC porting — italiano](https://berserk-hub150.github.io/VI-Radar-Live/it/gta-6-pc-porting/)
+
+The bilingual editorial guides distinguish reported native FPS from frame generation. Their selected GitHub metadata table is refreshed at deployment time; technical reports are reviewed separately.
