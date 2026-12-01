@@ -8,7 +8,7 @@
 <script>
 'use strict';
 // Set to the actual published GitHub repository URL before deployment.
-const PROJECT_URL = location.hostname.endsWith('.github.io') && location.pathname.split('/')[1] ? `https://github.com/${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : '';
+const PROJECT_URL = 'https://github.com/Berserk-hub150/VI-Radar-Live';
 const SOURCE='https://gta6pconline.com/it/porting';
 const projects=[['victory-amd','eikkapine',65.9,15.6],['foxhound','readmet3xt-lab',64.1,14.9],['VIctory-NVIDIA',null,58.8,null],['Whiplash-NVIDIA',null,58.4,null],['DexNom',null,44.8,null],['Whiplash-AMD',null,41.8,null],['NVIctory',null,41.1,null],['SlaktarnVI',null,40.6,null],['ReVIctory',null,30,null],['VIctory-xmem','lobomfz',79.5,18.4]].map(([name,owner,score,fps],i)=>({name,owner,score,fps,rank:i<9?i+1:null,mode:i<9?'RT off / ranked report':'RT on / unranked',source:SOURCE}));
 let archives=[{name:'Vice-Tay',owner:'TaynanGT',date:'2026-12-01',count:156,notice:'https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md'},{name:'Leonida',owner:'ItsNotRexed',date:'2026-11-24',count:3007,notice:'https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md'}];
