@@ -1,1 +1,4028 @@
-{"updatedAt":null,"repositories":[],"notices":[],"warnings":[]}
+{
+  "updatedAt": "2026-12-01T20:24:07+00:00",
+  "repositories": [
+    {
+      "id": 1467035512,
+      "name": "4lwayz/portwatch-vi",
+      "stars": 8055,
+      "forks": 244,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8055
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1362562155,
+      "name": "Likely7/Veyra-NRVideo",
+      "stars": 6623,
+      "forks": 481,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6623
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469441675,
+      "name": "ProjectLeonida/mandy",
+      "stars": 4249,
+      "forks": 896,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 4249
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1472898329,
+      "name": "DoubleGhosty/cool_fox",
+      "stars": 1232,
+      "forks": 528,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 1232
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466772859,
+      "name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "stars": 965,
+      "forks": 65,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 965
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1265640651,
+      "name": "ColinGPT9/clips-studio",
+      "stars": 784,
+      "forks": 168,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 784
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1355162478,
+      "name": "bridge-mind/leonida",
+      "stars": 697,
+      "forks": 98,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 697
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469549145,
+      "name": "ProjectLeonidaL/leonida",
+      "stars": 657,
+      "forks": 113,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 657
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1472887718,
+      "name": "HSgod/ps5-fpsunlocker-gta6",
+      "stars": 644,
+      "forks": 33,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 644
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 347977662,
+      "name": "pxvr-official/1",
+      "stars": 571,
+      "forks": 29,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 571
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 330361381,
+      "name": "TheOfficialFloW/gtasa_vita",
+      "stars": 476,
+      "forks": 49,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 476
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469586166,
+      "name": "pragyaangaur/VIctory-macOS",
+      "stars": 445,
+      "forks": 125,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 445
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1359153546,
+      "name": "linranff/GTA_SZ",
+      "stars": 433,
+      "forks": 46,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 433
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1000338841,
+      "name": "midudev/landing-gta-vi",
+      "stars": 399,
+      "forks": 54,
+      "status": "archived",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 399
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469083908,
+      "name": "vuyp/gta6-pc-race",
+      "stars": 390,
+      "forks": 8,
+      "status": "archived",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 390
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1476831209,
+      "name": "Lilpez/LPZ-Framegen",
+      "stars": 381,
+      "forks": 18,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 381
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475866464,
+      "name": "tshadofr/Leila",
+      "stars": 279,
+      "forks": 24,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 279
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474626061,
+      "name": "Eizovoid/gta-vi-ps5-patches",
+      "stars": 273,
+      "forks": 12,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 273
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1476717742,
+      "name": "0x-402/GTA-VI-PS5-Arabic-Patch",
+      "stars": 261,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 261
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477154497,
+      "name": "orbit-potter/gta-6-pc-trainer",
+      "stars": 253,
+      "forks": 18,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 253
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1004814372,
+      "name": "adrianhajdin/jsm_gta_vi_landing",
+      "stars": 215,
+      "forks": 78,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 215
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1343382498,
+      "name": "cyberleek-mirror/cyberleek",
+      "stars": 201,
+      "forks": 92,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 201
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477264310,
+      "name": "bastionattic/gta-6-pc-benchmark-trainer-x64",
+      "stars": 199,
+      "forks": 11,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 199
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1471583456,
+      "name": "ReachProject-Git/Reach-Project-Emulator-For-GTA-6",
+      "stars": 197,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 197
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474596162,
+      "name": "sonofhouse7-lab/gta6-120fps-nobelen",
+      "stars": 178,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 178
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474661138,
+      "name": "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan",
+      "stars": 177,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 177
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467216736,
+      "name": "pixl27/ProjectReCity",
+      "stars": 176,
+      "forks": 21,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 176
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474580939,
+      "name": "twalamin010-png/gta6-sadavenps5-gta-6",
+      "stars": 176,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 176
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1463666568,
+      "name": "beyondtahir/beyondgtaclips",
+      "stars": 174,
+      "forks": 21,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 174
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473769678,
+      "name": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+      "stars": 166,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 166
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473707200,
+      "name": "shristimalik91-ai/gta-vi-inspired-hud",
+      "stars": 165,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 165
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1195598254,
+      "name": "joncodeofficial/gta-vice-city-wasm",
+      "stars": 158,
+      "forks": 75,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 158
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466023010,
+      "name": "holdmysocks/SixNG",
+      "stars": 147,
+      "forks": 26,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 147
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 86475364,
+      "name": "umautobots/GTAVisionExport",
+      "stars": 138,
+      "forks": 41,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 138
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465719459,
+      "name": "breadbbbb/rpf9-explorer",
+      "stars": 119,
+      "forks": 29,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 119
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474398648,
+      "name": "ToLIManl/VIctory-Hydra",
+      "stars": 118,
+      "forks": 16,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 118
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475815853,
+      "name": "LuckyHead11/ViceLauncher",
+      "stars": 111,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 111
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1463085650,
+      "name": "Phosphenq/gta6-dlss5",
+      "stars": 104,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 104
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1464447512,
+      "name": "Vivian1987/gtavi-claudecode",
+      "stars": 102,
+      "forks": 42,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 102
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1462490079,
+      "name": "vossashtonai/gta6-clipper",
+      "stars": 95,
+      "forks": 26,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 95
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1464633662,
+      "name": "JamesCicada/GTAVI-Recomp",
+      "stars": 90,
+      "forks": 13,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 90
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469593077,
+      "name": "rorodev6/victory",
+      "stars": 84,
+      "forks": 12,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 84
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469499853,
+      "name": "Guernica4u/GTA6-PC-Port-Archive",
+      "stars": 80,
+      "forks": 22,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 80
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1470782125,
+      "name": "DesertGamer/VIPort",
+      "stars": 79,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 79
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1462255371,
+      "name": "rrobin9/clipper-engine",
+      "stars": 79,
+      "forks": 14,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 79
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1073969734,
+      "name": "subins2000/gta-vice-city-style-openstreetmap",
+      "stars": 77,
+      "forks": 7,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 77
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 115918830,
+      "name": "wsdjeg/gtags.vim",
+      "stars": 77,
+      "forks": 17,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 77
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1424874424,
+      "name": "Geckomacabre/GTA-VI-Inspired-HUD",
+      "stars": 76,
+      "forks": 11,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 76
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1351964869,
+      "name": "kleZ799/clipmint",
+      "stars": 76,
+      "forks": 19,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 76
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 981777313,
+      "name": "sergiotales1/gta-vi-website",
+      "stars": 74,
+      "forks": 15,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 74
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 337154240,
+      "name": "TheOfficialFloW/gtactw_vita",
+      "stars": 72,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 72
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1431686581,
+      "name": "ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin",
+      "stars": 68,
+      "forks": 15,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 68
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1338947485,
+      "name": "FermataRest/cyberleek-leak-research",
+      "stars": 65,
+      "forks": 36,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 65
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1457630720,
+      "name": "neubauerwilli/gta6-skill",
+      "stars": 65,
+      "forks": 11,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 65
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469440034,
+      "name": "DesignWithTommy/i95-GTA6-PC-Launcher",
+      "stars": 58,
+      "forks": 7,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 58
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1345942522,
+      "name": "wasifstark/GTA-V-Sandbox-Editor",
+      "stars": 58,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 58
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1470579877,
+      "name": "TheoBIET/OpenVI",
+      "stars": 56,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 56
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1455439372,
+      "name": "pedroxcardoso/maquina-cortes-gta",
+      "stars": 55,
+      "forks": 10,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 55
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1461242087,
+      "name": "alokbaraii/streamclipper",
+      "stars": 54,
+      "forks": 17,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 54
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 980137914,
+      "name": "asynchronousJavascriptor/GTAVI",
+      "stars": 54,
+      "forks": 38,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 54
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1463550767,
+      "name": "vossashtonai/gta6-clipper-windows",
+      "stars": 54,
+      "forks": 12,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 54
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474397223,
+      "name": "deFIATer/ps-patch-miami-complete-edition",
+      "stars": 53,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 53
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466755883,
+      "name": "rpatty-dev/PercyScarlett",
+      "stars": 53,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 53
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1421701164,
+      "name": "HazeCheetahDoor67/GTA-6-KytyPS5-GTA6",
+      "stars": 49,
+      "forks": 42,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 49
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1462693097,
+      "name": "eklavya-raj/gta6-uefi",
+      "stars": 49,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 49
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477819702,
+      "name": "Branchaedescribe/GTA6-Windows-Project",
+      "stars": 47,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 47
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477818992,
+      "name": "Coalaefortress/gta-vi-vice-city-neon-pc",
+      "stars": 47,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 47
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477820066,
+      "name": "Coordinategriveil/GTA6-PC-Port",
+      "stars": 47,
+      "forks": 50,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 47
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469926686,
+      "name": "NotHGM/save-garage",
+      "stars": 46,
+      "forks": 9,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 46
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469022902,
+      "name": "OnlyMoisties/GTA6-BootTest",
+      "stars": 46,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 46
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477820926,
+      "name": "Boardphoblade/GTA-6-PC",
+      "stars": 44,
+      "forks": 50,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 44
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477820454,
+      "name": "ControllerBlast38/GTA6-Leonida-Windows-Project",
+      "stars": 44,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 44
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477819362,
+      "name": "Burrowibncorrect/GTA6-Leonida-Windows-Port",
+      "stars": 43,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 43
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1472397220,
+      "name": "ProjectLeonida/Mandy-MacOS",
+      "stars": 43,
+      "forks": 13,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 43
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 999799,
+      "name": "vim-scripts/gtags.vim",
+      "stars": 41,
+      "forks": 35,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 41
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466674722,
+      "name": "meetox80/6stars",
+      "stars": 40,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 40
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1472014784,
+      "name": "viper-community/viper",
+      "stars": 40,
+      "forks": 12,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 40
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1461701586,
+      "name": "arcticloud/ai-stream-clipper",
+      "stars": 39,
+      "forks": 9,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 39
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1477821289,
+      "name": "civilcentipederuffle/gta-6-windows",
+      "stars": 39,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 39
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473633600,
+      "name": "kris1football101-del/gta-6-pc-release-port",
+      "stars": 39,
+      "forks": 28,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 39
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474546762,
+      "name": "kylepelham/El1xr",
+      "stars": 38,
+      "forks": 11,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 38
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473741600,
+      "name": "OnlyMoisties/gta6-native-db",
+      "stars": 34,
+      "forks": 8,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 34
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1452895986,
+      "name": "Two-Play/openRAGE",
+      "stars": 34,
+      "forks": 9,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 34
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1462849942,
+      "name": "Muyideen-js/gta-clipbot",
+      "stars": 33,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 33
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465068919,
+      "name": "psviethoa/gta6-text-lang",
+      "stars": 33,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 33
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1472797081,
+      "name": "modpapi/scripthook-vi",
+      "stars": 31,
+      "forks": 12,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 31
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474431882,
+      "name": "nullbrik/RageForge",
+      "stars": 31,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 31
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1406858416,
+      "name": "Magentareponder15/GTA6-PC-EMULATOR-PS5",
+      "stars": 30,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 30
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469504662,
+      "name": "IAmNotSiob/leonida-ce",
+      "stars": 29,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 29
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1358426367,
+      "name": "lmdatech/gta6-leonida-atlas",
+      "stars": 29,
+      "forks": 13,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 29
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1463202480,
+      "name": "pandeymynk/clipcutter",
+      "stars": 29,
+      "forks": 7,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 29
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1341309932,
+      "name": "Cliffunderlearn/Veyra-NRVideo",
+      "stars": 28,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 28
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1471932788,
+      "name": "Itsbatt/victory-unified",
+      "stars": 27,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 27
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475932063,
+      "name": "Kuroosh/vice-mod-menu-ps5",
+      "stars": 27,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 27
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475770011,
+      "name": "Noamb15/gta6-ps5-to-victory",
+      "stars": 27,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 27
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469870820,
+      "name": "shadany7824/LowVI",
+      "stars": 27,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 27
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1343950923,
+      "name": "Damikk19/gta6-fake-main-menu",
+      "stars": 26,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 26
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465514539,
+      "name": "gzonlin/gtavi-claudecode",
+      "stars": 26,
+      "forks": 15,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 26
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467008115,
+      "name": "HolyRoses/gta6-explorer",
+      "stars": 24,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 24
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1470889559,
+      "name": "Linox-IDK/LNX-victory",
+      "stars": 24,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 24
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1343148552,
+      "name": "ZeroHackz/cyberleek-viewer",
+      "stars": 24,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 24
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1468116230,
+      "name": "ragetools/openrage",
+      "stars": 24,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 24
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466827194,
+      "name": "Ahmet-Dedeler/bcpack-rs",
+      "stars": 23,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1348183558,
+      "name": "Geckomacabre/GTA-VI-Inspired-HUD-for-FiveM",
+      "stars": 23,
+      "forks": 7,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1438798309,
+      "name": "TheNoumanDev/zero-dollar-studio",
+      "stars": 23,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 190912934,
+      "name": "YouMarakshy/rockstar-newswire",
+      "stars": 23,
+      "forks": 32,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475278784,
+      "name": "didgori-1121/VIctory-Didgori",
+      "stars": 23,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473633931,
+      "name": "min-jason-001/gta-6-pc-release-port-v2",
+      "stars": 23,
+      "forks": 18,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473782709,
+      "name": "0v3rr/Tequesta",
+      "stars": 22,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 22
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1471650962,
+      "name": "HelloMoon-1/save-garage",
+      "stars": 22,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 22
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1359149027,
+      "name": "F5-Studio-FiveM/GTA-VI-HUD-FIVEM",
+      "stars": 21,
+      "forks": 8,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 21
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 339729097,
+      "name": "TinyRetroWarehouse/gtasa_vita",
+      "stars": 21,
+      "forks": 47,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 21
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467805875,
+      "name": "DesignWithTommy/6to5m",
+      "stars": 20,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 20
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1462986289,
+      "name": "fntpjrekcqqs/GTA-6-FPS-Boost-Optimizer-Hz-Unlock-Tool",
+      "stars": 20,
+      "forks": 19,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 20
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465976393,
+      "name": "woreksami/ttpf-studio",
+      "stars": 20,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 20
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467919381,
+      "name": "CoreyLyu76/gta6-save-editor",
+      "stars": 19,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1476147531,
+      "name": "Eizovoid/GTA-VI-61-CheatCodes-Unlocker",
+      "stars": 19,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 36564634,
+      "name": "GitExl/GTAViewer",
+      "stars": 19,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467841703,
+      "name": "Librett0/vice-lens",
+      "stars": 19,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473105559,
+      "name": "StanixF/GTA6-Engine",
+      "stars": 19,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465752777,
+      "name": "paryzius/ttpf-viewer",
+      "stars": 19,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1472122309,
+      "name": "Twiggy4K/gta-vi-save-tools",
+      "stars": 18,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 18
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1458569332,
+      "name": "ptomi96tp-art/gta6-clip-skill",
+      "stars": 18,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 18
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1464722345,
+      "name": "pagiii/gta6-tracker",
+      "stars": 17,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 17
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1470794518,
+      "name": "FQY55kai/ZJOU-VICTORY",
+      "stars": 16,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 16
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1478310698,
+      "name": "GamingCommunityCC/Gta6-Shader-decompiler",
+      "stars": 16,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 16
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1120016202,
+      "name": "OldJobobo/omarchy-florida-man-theme",
+      "stars": 16,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 16
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466270697,
+      "name": "fbritoferreira/gta6",
+      "stars": 16,
+      "forks": 8,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 16
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1470032683,
+      "name": "JozefDeTremmerie/CCS03",
+      "stars": 15,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 15
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1392043004,
+      "name": "TheAlgo7/overworld-maps",
+      "stars": 15,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 15
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475215354,
+      "name": "oakboat/gta6master",
+      "stars": 15,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 15
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1476369833,
+      "name": "Deya012/gta6-native-macos-metal-rust",
+      "stars": 14,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1452597881,
+      "name": "DiNaSoR/GTA6AR",
+      "stars": 14,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1451954976,
+      "name": "R3LAMP4GO/clipping-gta-6",
+      "stars": 14,
+      "forks": 7,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1458327566,
+      "name": "Zintara-studio/gta6-clipper",
+      "stars": 14,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1464337897,
+      "name": "krishnasharma2212/stream-clip-machine",
+      "stars": 14,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475995881,
+      "name": "IAteMyShirt/GTA-6-PS5-SaveGame",
+      "stars": 13,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 13
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474669624,
+      "name": "echris6/gta6-content-machine",
+      "stars": 13,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 13
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1464390590,
+      "name": "techwithtk/gta6-trim",
+      "stars": 13,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 13
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1471107865,
+      "name": "Aoody743/MetalVI",
+      "stars": 12,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479386775,
+      "name": "AstralDaimyo/GTA6-GTAVI-PC-PORT-prime-kit-dfd3",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479391569,
+      "name": "Coralflachateau/GTA6-GTAVI-PC-PORT-velvet-stack-e8d3",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1457899228,
+      "name": "Fearlessirvision1281/Monster-Hunter-Wilds-FPS-Optimizer-PC-Performance-Boost",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479397767,
+      "name": "FinancialTower/GTA6-GTAVI-PC-PORT-pulse-nest-66bb",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479396254,
+      "name": "Giantnyatrail/GTA6-GTAVI-PC-PORT-prime-tools-2b32",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479389896,
+      "name": "Loudinmemorialize/GTA6-GTAVI-PC-PORT-signal-studio-6713",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 743724485,
+      "name": "MishanPoudel/GTA-VI-Early-Access-",
+      "stars": 12,
+      "forks": 10,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479394667,
+      "name": "Scarletdrabond/GTA6-GTAVI-PC-PORT-pixel-spark-eaee",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466876617,
+      "name": "SentinelInteractive/0x52504639",
+      "stars": 12,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479401011,
+      "name": "Shatterfaannihilate/GTA6-GTAVI-PC-PORT-delta-nest-5223",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479385049,
+      "name": "TabooGrenadier/GTA6-GTAVI-PC-PORT-cobalt-engine-bba4",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479388396,
+      "name": "Taboonyoexpose60/GTA6-GTAVI-PC-PORT-swift-lab-f915",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479399299,
+      "name": "TradesmanPleat/GTA6-GTAVI-PC-PORT-crimson-works-6c99",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473448359,
+      "name": "kalinizer/victory-polaris",
+      "stars": 12,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1019176605,
+      "name": "kharalnirmal/GTA-VI-Landing-Page",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479393193,
+      "name": "radiuscrocmatch/GTA6-GTAVI-PC-PORT-clear-desk-e913",
+      "stars": 12,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1476142871,
+      "name": "soldsawn/ps5-gta6-rawaim",
+      "stars": 12,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1466827285,
+      "name": "Ahmet-Dedeler/rage9-re",
+      "stars": 11,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1265346688,
+      "name": "ahmedragab15/gta-vi",
+      "stars": 11,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469326111,
+      "name": "cyberpulse2077/OpenSix",
+      "stars": 11,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 400388379,
+      "name": "jaxparrow07/gta6-rpc-troll",
+      "stars": 11,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1345145623,
+      "name": "mamt104/gta6-discord-status-simulator",
+      "stars": 11,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 112752498,
+      "name": "racinmat/GTAVisionExport-postprocessing",
+      "stars": 11,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1476848254,
+      "name": "voidgrain/vice-suite",
+      "stars": 11,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465843705,
+      "name": "walkthestars/GTA6-Asset-Info",
+      "stars": 11,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1022096359,
+      "name": "AshimChoudhary/GTA-VI",
+      "stars": 10,
+      "forks": 9,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475135872,
+      "name": "D3ATHLY/GTA-VI-PS5-Turkce-Yama-FPS-Unlock",
+      "stars": 10,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467670697,
+      "name": "FaZeBuns/re-B.U.N.S",
+      "stars": 10,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 820661872,
+      "name": "MaslowCorporation/GTA-VICE-CITY-VR",
+      "stars": 10,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473866926,
+      "name": "deFIATer/GTA6-PS5-Web-Trainer",
+      "stars": 10,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1406679489,
+      "name": "electrondonoradapter/gta-6-install",
+      "stars": 10,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469131661,
+      "name": "kry-vex-gta/XBOX-Inspector",
+      "stars": 10,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1471187010,
+      "name": "LilBigJP/ztrx-ps5-save-import",
+      "stars": 9,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1471959232,
+      "name": "LoverCatys/ruff-lab",
+      "stars": 9,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1099919093,
+      "name": "andresjosehr/gta6launchday",
+      "stars": 9,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474512096,
+      "name": "cbw2580147369-commits/victory-arc-b580",
+      "stars": 9,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 970764031,
+      "name": "edgardevwork/2.2-MATRESHKARP-2.1-GTASA-64x",
+      "stars": 9,
+      "forks": 7,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1032786631,
+      "name": "emilwojcik93/gta-vice-city-nextgen-modding-guide",
+      "stars": 9,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465735784,
+      "name": "kutsalkiremitci/robz-play",
+      "stars": 9,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465766349,
+      "name": "oguzhanozfe/gta-vi-port-research",
+      "stars": 9,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1470622656,
+      "name": "shadshuvo/GanduTheftAutoVi",
+      "stars": 9,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1463845845,
+      "name": "thedarkcr0w/Xmouse",
+      "stars": 9,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469120023,
+      "name": "DurtyFree/gta-vi-data-dumps",
+      "stars": 8,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1288028406,
+      "name": "Nav-Prak/hue",
+      "stars": 8,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465315616,
+      "name": "dasepmoch/gtavi-claudecode",
+      "stars": 8,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1467895504,
+      "name": "fishingpvalues/gta6-pc-port-hub",
+      "stars": 8,
+      "forks": 9,
+      "status": "archived",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1106534004,
+      "name": "mehedihasanshefat/gta-six-landing-clone",
+      "stars": 8,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1458831450,
+      "name": "mishgoldenberg/clip-agent",
+      "stars": 8,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479134286,
+      "name": "Avalanchenyucurse/GTA6-GTAVI-PC-PORT-91267fb7",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479132043,
+      "name": "FireRouteBang/GTA6-GTAVI-PC-PORT-b01fb3c3",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479128677,
+      "name": "FireRouteBang/GTA6-GTAVI-PC-PORT-ed1f0ad2",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1382267642,
+      "name": "Higer23/gta6-discord-rpc",
+      "stars": 7,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1469010228,
+      "name": "Justyyin/Cyberleek-Gta6-Malware",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479133547,
+      "name": "OperativeCanopy/GTA6-GTAVI-PC-PORT-f74fb7ec",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479135018,
+      "name": "ProsecutorMenhir/GTA6-GTAVI-PC-PORT-3e563c6b",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1468911301,
+      "name": "ahmed605/GTA6-StringsDatabase",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479132686,
+      "name": "covescorpionlink/GTA6-GTAVI-PC-PORT-93cfb7b3",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1349534865,
+      "name": "debpalash/omarchy-gta6-theme",
+      "stars": 7,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1475501855,
+      "name": "emretascii/gta6-tr-yama",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1464038156,
+      "name": "jutsuhq/gta6-stream-clipper",
+      "stars": 7,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1474789857,
+      "name": "naixue2233/Yuk1-nvdia-gta6",
+      "stars": 7,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1012658835,
+      "name": "tafsirulislamapon/Gta6GASP",
+      "stars": 7,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1347847927,
+      "name": "wiltedauto/GTA6-Trainer---GTA-6-Trainer-2026",
+      "stars": 7,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1473671013,
+      "name": "yaak192/Victory-Lap-NVIDIA",
+      "stars": 7,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479236844,
+      "name": "Avalanchenyucurse/GTA6-GTAVI-Desktop-Port-01a8",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479247029,
+      "name": "Avalanchenyucurse/GTA6-GTAVI-Desktop-Port-c8781e23",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479238652,
+      "name": "Avalanchenyucurse/GTAVI-GTA6-Desktop-Port-2a65b661",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479248962,
+      "name": "Avalanchenyucurse/GTAVI-GTA6-PC-Port-1756",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479245006,
+      "name": "Avalanchenyucurse/GTAVI-GTA6-PC-Port-55a0",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479137561,
+      "name": "BladesmanView/GTA6-GTAVI-PC-PORT-e1dc03f9",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479295928,
+      "name": "BladesmanView/GTAVI-GTA6-Desktop-PC-Port-640786",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479302538,
+      "name": "BladesmanView/GTAVI-GTA6-Desktop-Port-492ba9",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479298269,
+      "name": "BladesmanView/GTAVI-GTA6-Desktop-Port-5618a5df",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479294032,
+      "name": "BladesmanView/GTAVI-GTA6-Desktop-Port-f61fc79b",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479300305,
+      "name": "BladesmanView/GTAVI-GTA6-PC-Port-b37f55fc",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479207739,
+      "name": "FireRouteBang/GTAVI-GTA6-PC-Desktop-Port-0257eb97",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479217237,
+      "name": "FireRouteBang/GTAVI-GTA6-PC-Desktop-Port-04fa",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479215863,
+      "name": "FireRouteBang/GTAVI-GTA6-PC-Desktop-Port-2d91",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479213865,
+      "name": "FireRouteBang/GTAVI-GTA6-PC-Port-167f94",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479206122,
+      "name": "FireRouteBang/GTAVI-PC-Port-GTA6-e6073def",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479229796,
+      "name": "OperativeCanopy/GTA6-GTAVI-Desktop-Port-94ef",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479234942,
+      "name": "OperativeCanopy/GTAVI-GTA6-Desktop-Port-c39a",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479227847,
+      "name": "OperativeCanopy/GTAVI-GTA6-PC-Desktop-Port-e3ea",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479231565,
+      "name": "OperativeCanopy/GTAVI-GTA6-PC-Port-664a1be4",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479233238,
+      "name": "OperativeCanopy/GTAVI-GTA6-PC-Port-89c33a",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479139115,
+      "name": "Postdraplain/GTA6-GTAVI-PC-PORT-db45cbe3",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479252551,
+      "name": "ProsecutorMenhir/GTAVI-GTA6-Desktop-Port-e3e8",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479250700,
+      "name": "ProsecutorMenhir/GTAVI-GTA6-PC-Port-7add50",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479254294,
+      "name": "ProsecutorMenhir/GTAVI-GTA6-PC-Port-7b7a",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479256335,
+      "name": "ProsecutorMenhir/GTAVI-GTA6-PC-Port-fc2027ba",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479138326,
+      "name": "SparkPrincipal/GTA6-GTAVI-PC-PORT-cc2ce7e7",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479312576,
+      "name": "SparkPrincipal/GTAVI-GTA6-PC-Desktop-Port-7546c4",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479310667,
+      "name": "SparkPrincipal/GTAVI-GTA6-PC-Port-c62e",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479309334,
+      "name": "SparkPrincipal/GTAVI-GTA6-PC-Port-e5f5af69",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 138116079,
+      "name": "bradenhurl/GTAVisionExport-DepthExtractor",
+      "stars": 6,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479223696,
+      "name": "covescorpionlink/GTAVI-GTA6-Desktop-Port-0d91",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479218793,
+      "name": "covescorpionlink/GTAVI-GTA6-PC-Port-1c61",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479225646,
+      "name": "covescorpionlink/GTAVI-GTA6-PC-Port-8a0ea844",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479222398,
+      "name": "covescorpionlink/GTAVI-GTA6-PC-Port-f1ba",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479220403,
+      "name": "covescorpionlink/GTAVI-GTA6-PC-Port-f230",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1479139844,
+      "name": "lowkazekageburst39/GTA6-GTAVI-PC-PORT-bdea5793",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 529213047,
+      "name": "virejdasani/GTA-IIIIII",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1468417666,
+      "name": "Hacck3y/gtavi-claudecode",
+      "stars": 5,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 5
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1468251133,
+      "name": "TSABIT1312/localclip-gtavi",
+      "stars": 5,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 5
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 110472557,
+      "name": "racinmat/GTAVisionExport-Server",
+      "stars": 5,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 5
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1465468231,
+      "name": "steven-van-opus/gtavi-aiproducer",
+      "stars": 5,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-01T20:24:07+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 5
+        }
+      ],
+      "delta": null,
+      "fork": false
+    }
+  ],
+  "notices": [
+    {
+      "name": "2026-12-01-take-two-10",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-10.md"
+    },
+    {
+      "name": "2026-12-01-take-two-11",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-11.md"
+    },
+    {
+      "name": "2026-12-01-take-two-2",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md"
+    },
+    {
+      "name": "2026-12-01-take-two-3",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md"
+    },
+    {
+      "name": "2026-12-01-take-two-4",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-4.md"
+    },
+    {
+      "name": "2026-12-01-take-two-5",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-5.md"
+    },
+    {
+      "name": "2026-12-01-take-two-6",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md"
+    },
+    {
+      "name": "2026-12-01-take-two-7",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-7.md"
+    },
+    {
+      "name": "2026-12-01-take-two-8",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-8.md"
+    },
+    {
+      "name": "2026-12-01-take-two-9",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-9.md"
+    },
+    {
+      "name": "2026-12-01-take-two",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-01",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md"
+    },
+    {
+      "name": "2026-11-24-take-two",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-11-24",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
+    }
+  ],
+  "warnings": []
+}
