@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-02T16:27:35+00:00",
+  "updatedAt": "2026-12-03T18:30:34+00:00",
   "repositories": [
     {
       "id": 1467035512,
       "name": "4lwayz/portwatch-vi",
-      "stars": 8138,
-      "forks": 245,
+      "stars": 8310,
+      "forks": 252,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -20,18 +20,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 8138
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 8310
         }
       ],
-      "delta": 82,
+      "delta": 172,
       "fork": false
     },
     {
       "id": 1362562155,
       "name": "Likely7/Veyra-NRVideo",
-      "stars": 6676,
-      "forks": 492,
+      "stars": 6762,
+      "forks": 497,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -44,9 +48,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 6676
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 6762
         }
       ],
-      "delta": 52,
+      "delta": 86,
       "fork": false
     },
     {
@@ -54,8 +62,8 @@
       "name": "ProjectLeonida/mandy",
       "stars": 4985,
       "forks": 1070,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "legal restriction",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -70,7 +78,7 @@
           "stars": 4985
         }
       ],
-      "delta": 728,
+      "delta": null,
       "fork": false
     },
     {
@@ -78,8 +86,8 @@
       "name": "DoubleGhosty/cool_fox",
       "stars": 1267,
       "forks": 525,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -90,16 +98,16 @@
           "stars": 1267
         }
       ],
-      "delta": 35,
+      "delta": null,
       "fork": false
     },
     {
       "id": 1466772859,
       "name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "stars": 992,
-      "forks": 68,
+      "stars": 1019,
+      "forks": 72,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -108,6 +116,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 992
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 1019
         }
       ],
       "delta": 27,
@@ -116,10 +128,10 @@
     {
       "id": 1265640651,
       "name": "ColinGPT9/clips-studio",
-      "stars": 785,
-      "forks": 169,
+      "stars": 790,
+      "forks": 171,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -128,18 +140,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 785
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 790
         }
       ],
-      "delta": 1,
+      "delta": 5,
       "fork": false
     },
     {
       "id": 1355162478,
       "name": "bridge-mind/leonida",
-      "stars": 710,
-      "forks": 101,
+      "stars": 716,
+      "forks": 102,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -148,18 +164,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 710
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 716
         }
       ],
-      "delta": 13,
+      "delta": 6,
       "fork": false
     },
     {
       "id": 1472887718,
       "name": "HSgod/ps5-fpsunlocker-gta6",
-      "stars": 685,
-      "forks": 36,
+      "stars": 705,
+      "forks": 38,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -168,9 +188,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 685
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 705
         }
       ],
-      "delta": 41,
+      "delta": 20,
       "fork": false
     },
     {
@@ -179,7 +203,7 @@
       "stars": 657,
       "forks": 113,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -195,7 +219,7 @@
       "stars": 572,
       "forks": 29,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -204,58 +228,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 572
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 330361381,
-      "name": "TheOfficialFloW/gtasa_vita",
-      "stars": 476,
-      "forks": 49,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 476
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 476
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 572
         }
       ],
       "delta": 0,
       "fork": false
     },
     {
-      "id": 1469586166,
-      "name": "pragyaangaur/VIctory-macOS",
-      "stars": 473,
-      "forks": 126,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 445
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 473
-        }
-      ],
-      "delta": 28,
-      "fork": false
-    },
-    {
       "id": 1475866464,
       "name": "tshadofr/Leila",
-      "stars": 457,
-      "forks": 45,
+      "stars": 510,
+      "forks": 55,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -268,18 +256,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 457
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 510
         }
       ],
-      "delta": 177,
+      "delta": 53,
       "fork": false
     },
     {
       "id": 1476831209,
       "name": "Lilpez/LPZ-Framegen",
-      "stars": 451,
-      "forks": 21,
+      "stars": 497,
+      "forks": 24,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -292,9 +284,57 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 451
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 497
         }
       ],
-      "delta": 69,
+      "delta": 46,
+      "fork": false
+    },
+    {
+      "id": 330361381,
+      "name": "TheOfficialFloW/gtasa_vita",
+      "stars": 476,
+      "forks": 49,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 476
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 476
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 476
+        }
+      ],
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1469586166,
+      "name": "pragyaangaur/VIctory-macOS",
+      "stars": 473,
+      "forks": 126,
+      "status": "legal restriction",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 445
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 473
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -303,7 +343,7 @@
       "stars": 434,
       "forks": 47,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -312,18 +352,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 434
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 434
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
       "id": 1000338841,
       "name": "midudev/landing-gta-vi",
-      "stars": 399,
+      "stars": 400,
       "forks": 54,
       "status": "archived",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -332,18 +376,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 399
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 400
         }
       ],
-      "delta": 0,
+      "delta": 1,
       "fork": false
     },
     {
       "id": 1469083908,
       "name": "vuyp/gta6-pc-race",
-      "stars": 387,
+      "stars": 390,
       "forks": 8,
       "status": "archived",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -356,18 +404,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 387
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 390
         }
       ],
-      "delta": -2,
+      "delta": 3,
       "fork": false
     },
     {
       "id": 1474626061,
       "name": "Eizovoid/gta-vi-ps5-patches",
-      "stars": 275,
+      "stars": 279,
       "forks": 12,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -376,18 +428,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 275
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 279
         }
       ],
-      "delta": 2,
+      "delta": 4,
       "fork": false
     },
     {
       "id": 1476717742,
       "name": "0x-402/GTA-VI-PS5-Arabic-Patch",
-      "stars": 262,
+      "stars": 267,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -396,9 +452,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 262
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 267
         }
       ],
-      "delta": 1,
+      "delta": 5,
       "fork": false
     },
     {
@@ -407,7 +467,7 @@
       "stars": 253,
       "forks": 18,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -423,7 +483,7 @@
       "stars": 216,
       "forks": 78,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -432,18 +492,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 216
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 216
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
       "id": 1343382498,
       "name": "cyberleek-mirror/cyberleek",
-      "stars": 200,
+      "stars": 201,
       "forks": 94,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -452,18 +516,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 200
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 201
         }
       ],
-      "delta": -1,
+      "delta": 1,
       "fork": false
     },
     {
       "id": 1471583456,
       "name": "ReachProject-Git/Reach-Project-Emulator-For-GTA-6",
-      "stars": 197,
+      "stars": 196,
       "forks": 4,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -472,9 +540,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 197
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 196
         }
       ],
-      "delta": 0,
+      "delta": -1,
       "fork": false
     },
     {
@@ -482,8 +554,8 @@
       "name": "bastionattic/gta-6-pc-benchmark-trainer-x64",
       "stars": 187,
       "forks": 10,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -494,16 +566,32 @@
           "stars": 187
         }
       ],
-      "delta": -12,
+      "delta": null,
+      "fork": false
+    },
+    {
+      "id": 1482074563,
+      "name": "GTA-VI-Port-Download/.github",
+      "stars": 184,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 184
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
       "id": 1467216736,
       "name": "pixl27/ProjectReCity",
-      "stars": 180,
+      "stars": 181,
       "forks": 20,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -512,18 +600,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 180
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 181
         }
       ],
-      "delta": 4,
+      "delta": 1,
       "fork": false
     },
     {
       "id": 1474596162,
       "name": "sonofhouse7-lab/gta6-120fps-nobelen",
-      "stars": 178,
+      "stars": 177,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -532,58 +624,46 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 178
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 177
         }
       ],
-      "delta": 0,
+      "delta": -1,
       "fork": false
     },
     {
       "id": 1474661138,
       "name": "permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan",
-      "stars": 177,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 177
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 177
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1474580939,
-      "name": "twalamin010-png/gta6-sadavenps5-gta-6",
       "stars": 176,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
-          "stars": 176
+          "stars": 177
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 177
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 176
         }
       ],
-      "delta": 0,
+      "delta": -1,
       "fork": false
     },
     {
       "id": 1463666568,
       "name": "beyondtahir/beyondgtaclips",
-      "stars": 174,
+      "stars": 175,
       "forks": 21,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -592,9 +672,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 174
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 175
         }
       ],
-      "delta": 0,
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1474580939,
+      "name": "twalamin010-png/gta6-sadavenps5-gta-6",
+      "stars": 175,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 176
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 176
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 175
+        }
+      ],
+      "delta": -1,
       "fork": false
     },
     {
@@ -603,7 +711,7 @@
       "stars": 165,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -612,9 +720,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 165
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 165
         }
       ],
-      "delta": -1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -623,7 +735,7 @@
       "stars": 164,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -632,9 +744,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 164
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 164
         }
       ],
-      "delta": -1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -643,7 +759,7 @@
       "stars": 161,
       "forks": 75,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -652,18 +768,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 161
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 161
         }
       ],
-      "delta": 3,
+      "delta": 0,
       "fork": false
     },
     {
       "id": 1466023010,
       "name": "holdmysocks/SixNG",
-      "stars": 154,
+      "stars": 159,
       "forks": 27,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -672,9 +792,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 154
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 159
         }
       ],
-      "delta": 7,
+      "delta": 5,
+      "fork": false
+    },
+    {
+      "id": 1474398648,
+      "name": "ToLIManl/VIctory-Hydra",
+      "stars": 153,
+      "forks": 21,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 118
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 132
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 153
+        }
+      ],
+      "delta": 21,
       "fork": false
     },
     {
@@ -682,8 +830,8 @@
       "name": "GTA-VI-Download/.github",
       "stars": 151,
       "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
@@ -699,7 +847,7 @@
       "stars": 138,
       "forks": 41,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -708,46 +856,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 138
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1474398648,
-      "name": "ToLIManl/VIctory-Hydra",
-      "stars": 132,
-      "forks": 16,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 118
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 132
-        }
-      ],
-      "delta": 14,
-      "fork": false
-    },
-    {
-      "id": 1465719459,
-      "name": "breadbbbb/rpf9-explorer",
-      "stars": 119,
-      "forks": 29,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 119
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 119
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 138
         }
       ],
       "delta": 0,
@@ -756,10 +868,10 @@
     {
       "id": 1475815853,
       "name": "LuckyHead11/ViceLauncher",
-      "stars": 116,
+      "stars": 128,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -768,9 +880,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 116
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 128
         }
       ],
-      "delta": 5,
+      "delta": 12,
+      "fork": false
+    },
+    {
+      "id": 1465719459,
+      "name": "breadbbbb/rpf9-explorer",
+      "stars": 120,
+      "forks": 30,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 119
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 119
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 120
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -779,7 +919,7 @@
       "stars": 104,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -787,6 +927,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 104
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 104
         }
       ],
@@ -796,10 +940,10 @@
     {
       "id": 1464447512,
       "name": "Vivian1987/gtavi-claudecode",
-      "stars": 103,
-      "forks": 42,
+      "stars": 104,
+      "forks": 43,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -808,38 +952,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 103
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 104
         }
       ],
       "delta": 1,
       "fork": false
     },
     {
-      "id": 1464633662,
-      "name": "JamesCicada/GTAVI-Recomp",
-      "stars": 94,
-      "forks": 14,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 90
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 94
-        }
-      ],
-      "delta": 4,
-      "fork": false
-    },
-    {
       "id": 1462490079,
       "name": "vossashtonai/gta6-clipper",
-      "stars": 94,
-      "forks": 26,
+      "stars": 96,
+      "forks": 27,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -848,9 +976,61 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 94
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 96
         }
       ],
-      "delta": -1,
+      "delta": 2,
+      "fork": false
+    },
+    {
+      "id": 1464633662,
+      "name": "JamesCicada/GTAVI-Recomp",
+      "stars": 95,
+      "forks": 15,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 90
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 94
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 95
+        }
+      ],
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1469499853,
+      "name": "Guernica4u/GTA6-PC-Port-Archive",
+      "stars": 88,
+      "forks": 22,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 80
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 84
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 88
+        }
+      ],
+      "delta": 4,
       "fork": false
     },
     {
@@ -859,7 +1039,7 @@
       "stars": 86,
       "forks": 10,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -868,38 +1048,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 86
-        }
-      ],
-      "delta": 2,
-      "fork": false
-    },
-    {
-      "id": 1469499853,
-      "name": "Guernica4u/GTA6-PC-Port-Archive",
-      "stars": 84,
-      "forks": 22,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 80
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 84
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 86
         }
       ],
-      "delta": 4,
+      "delta": 0,
       "fork": false
     },
     {
       "id": 1470782125,
       "name": "DesertGamer/VIPort",
-      "stars": 80,
+      "stars": 81,
       "forks": 5,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -908,6 +1072,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 80
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 81
         }
       ],
       "delta": 1,
@@ -916,10 +1084,10 @@
     {
       "id": 1424874424,
       "name": "Geckomacabre/GTA-VI-Inspired-HUD",
-      "stars": 79,
+      "stars": 80,
       "forks": 12,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -928,9 +1096,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 79
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 80
         }
       ],
-      "delta": 3,
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1351964869,
+      "name": "kleZ799/clipmint",
+      "stars": 79,
+      "forks": 19,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 76
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 77
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 79
+        }
+      ],
+      "delta": 2,
       "fork": false
     },
     {
@@ -939,7 +1135,7 @@
       "stars": 79,
       "forks": 14,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -947,6 +1143,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 79
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 79
         }
       ],
@@ -954,23 +1154,27 @@
       "fork": false
     },
     {
-      "id": 1351964869,
-      "name": "kleZ799/clipmint",
-      "stars": 77,
-      "forks": 19,
+      "id": 1473633600,
+      "name": "kris1football101-del/gta-6-pc-release-port",
+      "stars": 78,
+      "forks": 57,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
-          "stars": 76
+          "stars": 39
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
-          "stars": 77
+          "stars": 38
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 78
         }
       ],
-      "delta": 1,
+      "delta": 40,
       "fork": false
     },
     {
@@ -979,7 +1183,7 @@
       "stars": 77,
       "forks": 7,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -987,6 +1191,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 77
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 77
         }
       ],
@@ -999,7 +1207,7 @@
       "stars": 77,
       "forks": 17,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1007,6 +1215,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 77
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 77
         }
       ],
@@ -1019,7 +1231,7 @@
       "stars": 74,
       "forks": 15,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1027,6 +1239,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 74
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 74
         }
       ],
@@ -1039,7 +1255,7 @@
       "stars": 72,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1047,6 +1263,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 72
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 72
         }
       ],
@@ -1056,10 +1276,10 @@
     {
       "id": 1431686581,
       "name": "ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin",
-      "stars": 68,
+      "stars": 69,
       "forks": 15,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1068,9 +1288,97 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 68
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 69
         }
       ],
-      "delta": 0,
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1469926686,
+      "name": "NotHGM/save-garage",
+      "stars": 69,
+      "forks": 16,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 46
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 56
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 69
+        }
+      ],
+      "delta": 13,
+      "fork": false
+    },
+    {
+      "id": 1480392575,
+      "name": "ArcherEsteem/GTA6-Vice-City-PC-Port",
+      "stars": 67,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 32
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
+        }
+      ],
+      "delta": 35,
+      "fork": false
+    },
+    {
+      "id": 1480392594,
+      "name": "Centiwithincrucible/GTA6-PC-Port-Research",
+      "stars": 67,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 37
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
+        }
+      ],
+      "delta": 30,
+      "fork": false
+    },
+    {
+      "id": 1480392569,
+      "name": "ColorsGateThrive/GTA6-Vice-City-Windows-Project",
+      "stars": 67,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 36
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
+        }
+      ],
+      "delta": 31,
       "fork": false
     },
     {
@@ -1079,14 +1387,18 @@
       "stars": 67,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 67
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -1095,14 +1407,18 @@
       "stars": 67,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 67
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -1111,14 +1427,18 @@
       "stars": 67,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 67
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -1127,14 +1447,18 @@
       "stars": 67,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 67
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -1143,14 +1467,18 @@
       "stars": 67,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 67
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 67
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -1159,7 +1487,7 @@
       "stars": 65,
       "forks": 36,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1167,6 +1495,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 65
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 65
         }
       ],
@@ -1179,7 +1511,7 @@
       "stars": 65,
       "forks": 11,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1187,6 +1519,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 65
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 65
         }
       ],
@@ -1196,10 +1532,10 @@
     {
       "id": 1470579877,
       "name": "TheoBIET/OpenVI",
-      "stars": 61,
-      "forks": 6,
+      "stars": 64,
+      "forks": 8,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1208,18 +1544,46 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 61
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 64
         }
       ],
-      "delta": 5,
+      "delta": 3,
+      "fork": false
+    },
+    {
+      "id": 1473633931,
+      "name": "min-jason-001/gta-6-pc-release-port-v2",
+      "stars": 63,
+      "forks": 18,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 23
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 23
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 63
+        }
+      ],
+      "delta": 40,
       "fork": false
     },
     {
       "id": 1469440034,
       "name": "DesignWithTommy/i95-GTA6-PC-Launcher",
-      "stars": 59,
+      "stars": 61,
       "forks": 7,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1228,9 +1592,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 59
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 61
         }
       ],
-      "delta": 1,
+      "delta": 2,
       "fork": false
     },
     {
@@ -1239,7 +1607,7 @@
       "stars": 58,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1247,6 +1615,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 58
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 58
         }
       ],
@@ -1254,32 +1626,12 @@
       "fork": false
     },
     {
-      "id": 1469926686,
-      "name": "NotHGM/save-garage",
-      "stars": 56,
-      "forks": 11,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 46
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 56
-        }
-      ],
-      "delta": 10,
-      "fork": false
-    },
-    {
       "id": 1474397223,
       "name": "deFIATer/ps-patch-miami-complete-edition",
-      "stars": 55,
+      "stars": 57,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1288,6 +1640,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 55
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 57
         }
       ],
       "delta": 2,
@@ -1299,7 +1655,7 @@
       "stars": 55,
       "forks": 10,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1307,6 +1663,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 55
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 55
         }
       ],
@@ -1319,7 +1679,7 @@
       "stars": 55,
       "forks": 5,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1328,9 +1688,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 55
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 55
         }
       ],
-      "delta": 2,
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1463550767,
+      "name": "vossashtonai/gta6-clipper-windows",
+      "stars": 55,
+      "forks": 13,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 54
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 54
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 55
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -1339,7 +1727,7 @@
       "stars": 54,
       "forks": 17,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1347,6 +1735,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 54
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 54
         }
       ],
@@ -1359,7 +1751,7 @@
       "stars": 54,
       "forks": 38,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1367,6 +1759,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 54
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 54
         }
       ],
@@ -1374,23 +1770,43 @@
       "fork": false
     },
     {
-      "id": 1463550767,
-      "name": "vossashtonai/gta6-clipper-windows",
-      "stars": 54,
-      "forks": 13,
+      "id": 1472397220,
+      "name": "ProjectLeonida/Mandy-MacOS",
+      "stars": 53,
+      "forks": 17,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
-          "stars": 54
+          "stars": 43
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
-          "stars": 54
+          "stars": 48
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 53
         }
       ],
-      "delta": 0,
+      "delta": 5,
+      "fork": false
+    },
+    {
+      "id": 1421729039,
+      "name": "grottoroutetie65/GTA-6-KytyPS5-GTA6",
+      "stars": 52,
+      "forks": 50,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 52
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -1398,8 +1814,8 @@
       "name": "EnsignSpiderEnergy/GTA-6-KytyPS5-GTA6",
       "stars": 51,
       "forks": 50,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
@@ -1410,12 +1826,36 @@
       "fork": false
     },
     {
+      "id": 1462693097,
+      "name": "eklavya-raj/gta6-uefi",
+      "stars": 50,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 49
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 49
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 50
+        }
+      ],
+      "delta": 1,
+      "fork": false
+    },
+    {
       "id": 1421701164,
       "name": "HazeCheetahDoor67/GTA-6-KytyPS5-GTA6",
       "stars": 49,
       "forks": 42,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1426,52 +1866,12 @@
       "fork": false
     },
     {
-      "id": 1462693097,
-      "name": "eklavya-raj/gta6-uefi",
-      "stars": 49,
-      "forks": 5,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 49
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 49
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1472397220,
-      "name": "ProjectLeonida/Mandy-MacOS",
-      "stars": 48,
-      "forks": 15,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 43
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 48
-        }
-      ],
-      "delta": 5,
-      "fork": false
-    },
-    {
       "id": 1477818992,
       "name": "Coalaefortress/gta-vi-vice-city-neon-pc",
       "stars": 47,
       "forks": 0,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1487,7 +1887,7 @@
       "stars": 47,
       "forks": 4,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1496,9 +1896,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 47
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 47
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -1507,7 +1911,7 @@
       "stars": 45,
       "forks": 46,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1516,9 +1920,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 45
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 45
         }
       ],
-      "delta": -2,
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1472014784,
+      "name": "viper-community/viper",
+      "stars": 45,
+      "forks": 12,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 40
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 40
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 45
+        }
+      ],
+      "delta": 5,
       "fork": false
     },
     {
@@ -1527,7 +1959,7 @@
       "stars": 44,
       "forks": 50,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1540,10 +1972,10 @@
     {
       "id": 1477819702,
       "name": "Branchaedescribe/GTA6-Windows-Project",
-      "stars": 43,
+      "stars": 44,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1552,18 +1984,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 43
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 44
         }
       ],
-      "delta": -4,
+      "delta": 1,
       "fork": false
     },
     {
       "id": 1466674722,
       "name": "meetox80/6stars",
-      "stars": 42,
+      "stars": 44,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1572,58 +2008,46 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 42
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 44
         }
       ],
       "delta": 2,
       "fork": false
     },
     {
-      "id": 1477819362,
-      "name": "Burrowibncorrect/GTA6-Leonida-Windows-Port",
-      "stars": 41,
-      "forks": 0,
+      "id": 1452895986,
+      "name": "Two-Play/openRAGE",
+      "stars": 43,
+      "forks": 11,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
+          "stars": 34
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 35
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 43
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 41
         }
       ],
-      "delta": -2,
-      "fork": false
-    },
-    {
-      "id": 1477820454,
-      "name": "ControllerBlast38/GTA6-Leonida-Windows-Project",
-      "stars": 41,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 44
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 41
-        }
-      ],
-      "delta": -3,
+      "delta": 8,
       "fork": false
     },
     {
       "id": 1461701586,
       "name": "arcticloud/ai-stream-clipper",
-      "stars": 41,
-      "forks": 11,
+      "stars": 42,
+      "forks": 12,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1632,9 +2056,61 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 41
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 42
         }
       ],
-      "delta": 2,
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1477819362,
+      "name": "Burrowibncorrect/GTA6-Leonida-Windows-Port",
+      "stars": 41,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 43
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 41
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 41
+        }
+      ],
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1477820454,
+      "name": "ControllerBlast38/GTA6-Leonida-Windows-Project",
+      "stars": 41,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 44
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 41
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 41
+        }
+      ],
+      "delta": 0,
       "fork": false
     },
     {
@@ -1643,7 +2119,7 @@
       "stars": 41,
       "forks": 35,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1651,6 +2127,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 41
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 41
         }
       ],
@@ -1663,7 +2143,7 @@
       "stars": 40,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1672,25 +2152,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 40
-        }
-      ],
-      "delta": 10,
-      "fork": false
-    },
-    {
-      "id": 1472014784,
-      "name": "viper-community/viper",
-      "stars": 40,
-      "forks": 11,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 40
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 40
         }
       ],
@@ -1698,12 +2162,28 @@
       "fork": false
     },
     {
+      "id": 1482280040,
+      "name": "ProtectorProvide71/gta-6-pc-port",
+      "stars": 40,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 40
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
       "id": 1474546762,
       "name": "kylepelham/El1xr",
-      "stars": 39,
+      "stars": 38,
       "forks": 12,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1712,25 +2192,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 39
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1473633600,
-      "name": "kris1football101-del/gta-6-pc-release-port",
-      "stars": 38,
-      "forks": 28,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 39
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 38
         }
       ],
@@ -1738,84 +2202,12 @@
       "fork": false
     },
     {
-      "id": 1480392594,
-      "name": "Centiwithincrucible/GTA6-PC-Port-Research",
-      "stars": 37,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 37
-        }
-      ],
-      "delta": null,
-      "fork": false
-    },
-    {
-      "id": 1480392569,
-      "name": "ColorsGateThrive/GTA6-Vice-City-Windows-Project",
-      "stars": 36,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 36
-        }
-      ],
-      "delta": null,
-      "fork": false
-    },
-    {
-      "id": 1452895986,
-      "name": "Two-Play/openRAGE",
-      "stars": 35,
-      "forks": 9,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 34
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 35
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1477821289,
-      "name": "civilcentipederuffle/gta-6-windows",
-      "stars": 35,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 39
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 35
-        }
-      ],
-      "delta": -4,
-      "fork": false
-    },
-    {
       "id": 1472797081,
       "name": "modpapi/scripthook-vi",
-      "stars": 35,
-      "forks": 12,
+      "stars": 38,
+      "forks": 13,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1824,18 +2216,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 35
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 38
         }
       ],
-      "delta": 4,
+      "delta": 3,
       "fork": false
     },
     {
       "id": 1473741600,
       "name": "OnlyMoisties/gta6-native-db",
-      "stars": 34,
+      "stars": 36,
       "forks": 9,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1844,9 +2240,77 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 34
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 36
         }
       ],
-      "delta": 0,
+      "delta": 2,
+      "fork": false
+    },
+    {
+      "id": 1477821289,
+      "name": "civilcentipederuffle/gta-6-windows",
+      "stars": 36,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 39
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 35
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 36
+        }
+      ],
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1474431882,
+      "name": "nullbrik/RageForge",
+      "stars": 36,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 31
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 33
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 36
+        }
+      ],
+      "delta": 3,
+      "fork": false
+    },
+    {
+      "id": 1468537693,
+      "name": "Xyloechoon/GTA-rpocket-team-VI-Inspired-HUD",
+      "stars": 34,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 34
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -1855,7 +2319,7 @@
       "stars": 33,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1863,30 +2327,14 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 33
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 33
         }
       ],
       "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1474431882,
-      "name": "nullbrik/RageForge",
-      "stars": 33,
-      "forks": 5,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 31
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 33
-        }
-      ],
-      "delta": 2,
       "fork": false
     },
     {
@@ -1895,7 +2343,7 @@
       "stars": 33,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1903,6 +2351,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 33
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 33
         }
       ],
@@ -1910,48 +2362,12 @@
       "fork": false
     },
     {
-      "id": 1480392575,
-      "name": "ArcherEsteem/GTA6-Vice-City-PC-Port",
-      "stars": 32,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 32
-        }
-      ],
-      "delta": null,
-      "fork": false
-    },
-    {
-      "id": 1463202480,
-      "name": "pandeymynk/clipcutter",
-      "stars": 31,
-      "forks": 7,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 29
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 31
-        }
-      ],
-      "delta": 2,
-      "fork": false
-    },
-    {
       "id": 1469504662,
       "name": "IAmNotSiob/leonida-ce",
-      "stars": 30,
+      "stars": 31,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1960,6 +2376,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 30
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 31
         }
       ],
       "delta": 1,
@@ -1968,10 +2388,10 @@
     {
       "id": 1475770011,
       "name": "Noamb15/gta6-ps5-to-victory",
-      "stars": 29,
+      "stars": 31,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -1980,6 +2400,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 29
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 31
         }
       ],
       "delta": 2,
@@ -1988,10 +2412,10 @@
     {
       "id": 1358426367,
       "name": "lmdatech/gta6-leonida-atlas",
-      "stars": 29,
+      "stars": 31,
       "forks": 14,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2000,46 +2424,34 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 29
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1469870820,
-      "name": "shadany7824/LowVI",
-      "stars": 29,
-      "forks": 2,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 27
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 29
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 31
         }
       ],
       "delta": 2,
       "fork": false
     },
     {
-      "id": 1341309932,
-      "name": "Cliffunderlearn/Veyra-NRVideo",
-      "stars": 28,
-      "forks": 0,
+      "id": 1463202480,
+      "name": "pandeymynk/clipcutter",
+      "stars": 31,
+      "forks": 9,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
-          "stars": 28
+          "stars": 29
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
-          "stars": 28
+          "stars": 31
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 31
         }
       ],
       "delta": 0,
@@ -2048,10 +2460,10 @@
     {
       "id": 1475932063,
       "name": "Kuroosh/vice-mod-menu-ps5",
-      "stars": 28,
+      "stars": 29,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2060,9 +2472,109 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 28
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 29
         }
       ],
       "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1475215354,
+      "name": "oakboat/gta6master",
+      "stars": 29,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 15
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 20
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 29
+        }
+      ],
+      "delta": 9,
+      "fork": false
+    },
+    {
+      "id": 1469870820,
+      "name": "shadany7824/LowVI",
+      "stars": 29,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 27
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 29
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 29
+        }
+      ],
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1341309932,
+      "name": "Cliffunderlearn/Veyra-NRVideo",
+      "stars": 28,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 28
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 28
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 28
+        }
+      ],
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1468116230,
+      "name": "ragetools/openrage",
+      "stars": 28,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 24
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 26
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 28
+        }
+      ],
+      "delta": 2,
       "fork": false
     },
     {
@@ -2071,7 +2583,7 @@
       "stars": 27,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2079,6 +2591,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 27
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 27
         }
       ],
@@ -2091,7 +2607,7 @@
       "stars": 26,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2099,6 +2615,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 26
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 26
         }
       ],
@@ -2111,7 +2631,7 @@
       "stars": 26,
       "forks": 4,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2120,9 +2640,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 26
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 26
         }
       ],
-      "delta": 2,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2131,7 +2655,7 @@
       "stars": 26,
       "forks": 15,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2139,6 +2663,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 26
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 26
         }
       ],
@@ -2146,12 +2674,36 @@
       "fork": false
     },
     {
-      "id": 1468116230,
-      "name": "ragetools/openrage",
-      "stars": 26,
+      "id": 1476369833,
+      "name": "Deya012/VIvid",
+      "stars": 25,
       "forks": 5,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 14
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 19
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 25
+        }
+      ],
+      "delta": 6,
+      "fork": false
+    },
+    {
+      "id": 1470889559,
+      "name": "Linox-IDK/LNX-victory",
+      "stars": 25,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2159,10 +2711,14 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
-          "stars": 26
+          "stars": 24
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 25
         }
       ],
-      "delta": 2,
+      "delta": 1,
       "fork": false
     },
     {
@@ -2171,7 +2727,7 @@
       "stars": 24,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2180,25 +2736,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 24
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1470889559,
-      "name": "Linox-IDK/LNX-victory",
-      "stars": 24,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 24
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 24
         }
       ],
@@ -2211,7 +2751,7 @@
       "stars": 24,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2219,6 +2759,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 24
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 24
         }
       ],
@@ -2231,7 +2775,7 @@
       "stars": 23,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2240,9 +2784,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 23
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 23
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2251,7 +2799,7 @@
       "stars": 23,
       "forks": 7,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2260,9 +2808,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 23
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 23
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1471650962,
+      "name": "HelloMoon-1/save-garage",
+      "stars": 23,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 22
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 22
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 23
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -2271,7 +2847,7 @@
       "stars": 23,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2279,6 +2855,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 23
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 23
         }
       ],
@@ -2291,7 +2871,7 @@
       "stars": 23,
       "forks": 31,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2299,6 +2879,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 23
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 23
         }
       ],
@@ -2311,7 +2895,7 @@
       "stars": 23,
       "forks": 4,
       "status": "unavailable",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2322,23 +2906,27 @@
       "fork": false
     },
     {
-      "id": 1473633931,
-      "name": "min-jason-001/gta-6-pc-release-port-v2",
+      "id": 1465752777,
+      "name": "paryzius/ttpf-viewer",
       "stars": 23,
-      "forks": 18,
+      "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
-          "stars": 23
+          "stars": 19
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 22
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 23
         }
       ],
-      "delta": 0,
+      "delta": 1,
       "fork": false
     },
     {
@@ -2347,7 +2935,7 @@
       "stars": 23,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2356,49 +2944,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 23
-        }
-      ],
-      "delta": 3,
-      "fork": false
-    },
-    {
-      "id": 1471650962,
-      "name": "HelloMoon-1/save-garage",
-      "stars": 22,
-      "forks": 1,
-      "status": "archived",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 22
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 22
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 23
         }
       ],
       "delta": 0,
       "fork": false
     },
     {
-      "id": 1465752777,
-      "name": "paryzius/ttpf-viewer",
+      "id": 339729097,
+      "name": "TinyRetroWarehouse/gtasa_vita",
       "stars": 22,
-      "forks": 2,
+      "forks": 47,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
-          "stars": 19
+          "stars": 21
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 21
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 22
         }
       ],
-      "delta": 3,
+      "delta": 1,
       "fork": false
     },
     {
@@ -2407,7 +2983,7 @@
       "stars": 21,
       "forks": 4,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2416,9 +2992,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 21
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 21
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2427,7 +3007,7 @@
       "stars": 21,
       "forks": 8,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2436,18 +3016,38 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 21
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 21
         }
       ],
       "delta": 0,
       "fork": false
     },
     {
+      "id": 1479909355,
+      "name": "Lesloo/longroad",
+      "stars": 21,
+      "forks": 6,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 21
+        }
+      ],
+      "delta": null,
+      "fork": false
+    },
+    {
       "id": 1467841703,
       "name": "Librett0/vice-lens",
       "stars": 21,
-      "forks": 2,
+      "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2456,9 +3056,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 21
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 21
         }
       ],
-      "delta": 2,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2466,8 +3070,8 @@
       "name": "StanixF/GTA6-Engine",
       "stars": 21,
       "forks": 4,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2478,27 +3082,7 @@
           "stars": 21
         }
       ],
-      "delta": 2,
-      "fork": false
-    },
-    {
-      "id": 339729097,
-      "name": "TinyRetroWarehouse/gtasa_vita",
-      "stars": 21,
-      "forks": 47,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 21
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 21
-        }
-      ],
-      "delta": 0,
+      "delta": null,
       "fork": false
     },
     {
@@ -2507,7 +3091,7 @@
       "stars": 20,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2516,9 +3100,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 20
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 20
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2527,7 +3115,7 @@
       "stars": 20,
       "forks": 19,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2535,70 +3123,14 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 20
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 20
         }
       ],
       "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1475215354,
-      "name": "oakboat/gta6master",
-      "stars": 20,
-      "forks": 4,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 15
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 20
-        }
-      ],
-      "delta": 5,
-      "fork": false
-    },
-    {
-      "id": 1467919381,
-      "name": "CoreyLyu76/gta6-save-editor",
-      "stars": 19,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 19
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 19
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1476369833,
-      "name": "Deya012/VIvid",
-      "stars": 19,
-      "forks": 3,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 14
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 19
-        }
-      ],
-      "delta": 5,
       "fork": false
     },
     {
@@ -2607,7 +3139,7 @@
       "stars": 19,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2616,9 +3148,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 19
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 19
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1467919381,
+      "name": "CoreyLyu76/gta6-save-editor",
+      "stars": 18,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 19
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 19
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 18
+        }
+      ],
+      "delta": -1,
       "fork": false
     },
     {
@@ -2627,7 +3187,7 @@
       "stars": 18,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2636,45 +3196,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 18
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1464722345,
-      "name": "pagiii/gta6-tracker",
-      "stars": 18,
-      "forks": 1,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 17
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 18
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1458569332,
-      "name": "ptomi96tp-art/gta6-clip-skill",
-      "stars": 18,
-      "forks": 3,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 18
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 18
         }
       ],
@@ -2684,10 +3208,10 @@
     {
       "id": 1466270697,
       "name": "fbritoferreira/gta6",
-      "stars": 17,
-      "forks": 8,
+      "stars": 18,
+      "forks": 10,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2696,6 +3220,106 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 17
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 18
+        }
+      ],
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1464722345,
+      "name": "pagiii/gta6-tracker",
+      "stars": 18,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 17
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 18
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 18
+        }
+      ],
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1458569332,
+      "name": "ptomi96tp-art/gta6-clip-skill",
+      "stars": 17,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 18
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 18
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 17
+        }
+      ],
+      "delta": -1,
+      "fork": false
+    },
+    {
+      "id": 1471107865,
+      "name": "Aoody743/MetalVI",
+      "stars": 16,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 16
+        }
+      ],
+      "delta": 4,
+      "fork": false
+    },
+    {
+      "id": 1470794518,
+      "name": "FQY55kai/ZJOU-VICTORY",
+      "stars": 16,
+      "forks": 5,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 16
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 15
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 16
         }
       ],
       "delta": 1,
@@ -2707,7 +3331,7 @@
       "stars": 16,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2715,6 +3339,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 16
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 16
         }
       ],
@@ -2727,7 +3355,7 @@
       "stars": 16,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2735,6 +3363,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 16
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 16
         }
       ],
@@ -2747,7 +3379,7 @@
       "stars": 16,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2756,18 +3388,22 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 16
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 16
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
       "id": 1476142871,
       "name": "soldsawn/ps5-gta6-rawaim",
       "stars": 16,
-      "forks": 1,
+      "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2776,29 +3412,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 16
-        }
-      ],
-      "delta": 4,
-      "fork": false
-    },
-    {
-      "id": 1470794518,
-      "name": "FQY55kai/ZJOU-VICTORY",
-      "stars": 15,
-      "forks": 5,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 16
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 15
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 16
         }
       ],
-      "delta": -1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2807,7 +3427,7 @@
       "stars": 15,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2816,9 +3436,33 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 15
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 15
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1475481819,
+      "name": "Lanza17/VIctory-GTX1060-ES",
+      "stars": 15,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 15
+        }
+      ],
+      "delta": 3,
       "fork": false
     },
     {
@@ -2827,7 +3471,7 @@
       "stars": 15,
       "forks": 5,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2836,9 +3480,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 15
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 15
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2847,7 +3495,7 @@
       "stars": 14,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2855,6 +3503,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 14
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 14
         }
       ],
@@ -2867,7 +3519,7 @@
       "stars": 14,
       "forks": 7,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2875,6 +3527,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 14
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 14
         }
       ],
@@ -2885,9 +3541,9 @@
       "id": 1466876617,
       "name": "SentinelInteractive/0x52504639",
       "stars": 14,
-      "forks": 3,
+      "forks": 4,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2896,9 +3552,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 14
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 14
         }
       ],
-      "delta": 2,
+      "delta": 0,
       "fork": false
     },
     {
@@ -2907,7 +3567,7 @@
       "stars": 14,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2916,9 +3576,53 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 14
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 14
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1474669624,
+      "name": "echris6/gta6-content-machine",
+      "stars": 14,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 13
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 13
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1481528765,
+      "name": "mastersword64/GTA6-FM",
+      "stars": 14,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 14
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -2927,7 +3631,7 @@
       "stars": 13,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2935,6 +3639,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 13
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 13
         }
       ],
@@ -2947,7 +3655,7 @@
       "stars": 13,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2956,29 +3664,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 13
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1474669624,
-      "name": "echris6/gta6-content-machine",
-      "stars": 13,
-      "forks": 2,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 13
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 13
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1479385049,
+      "name": "TabooGrenadier/GTA6-GTAVI-PC-PORT-cobalt-engine-bba4",
+      "stars": 13,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 13
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -2987,7 +3703,7 @@
       "stars": 13,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -2996,9 +3712,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 13
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 13
         }
       ],
-      "delta": 1,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3007,7 +3727,7 @@
       "stars": 13,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3016,9 +3736,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 13
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 13
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1476848254,
+      "name": "voidgrain/vice-suite",
+      "stars": 13,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 11
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 13
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -3026,8 +3774,8 @@
       "name": "walkthestars/GTA6-Asset-Info",
       "stars": 13,
       "forks": 4,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "unavailable",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3038,7 +3786,7 @@
           "stars": 13
         }
       ],
-      "delta": 2,
+      "delta": null,
       "fork": false
     },
     {
@@ -3047,7 +3795,7 @@
       "stars": 12,
       "forks": 5,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3056,25 +3804,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 12
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1471107865,
-      "name": "Aoody743/MetalVI",
-      "stars": 12,
-      "forks": 4,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 12
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3087,7 +3819,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3095,6 +3827,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3107,7 +3843,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3115,6 +3851,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3127,7 +3867,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3135,6 +3875,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3147,7 +3891,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3155,6 +3899,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3167,7 +3915,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3176,25 +3924,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 12
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1475481819,
-      "name": "Lanza17/VIctory-GTX1060-ES",
-      "stars": 12,
-      "forks": 3,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
+        },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3203,7 +3939,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3211,6 +3947,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3223,7 +3963,7 @@
       "stars": 12,
       "forks": 10,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3231,6 +3971,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3243,7 +3987,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3252,25 +3996,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 12
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1479385049,
-      "name": "TabooGrenadier/GTA6-GTAVI-PC-PORT-cobalt-engine-bba4",
-      "stars": 12,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 12
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3283,7 +4011,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3291,6 +4019,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3303,7 +4035,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3312,9 +4044,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 12
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1473866926,
+      "name": "deFIATer/GTA6-PS5-Web-Trainer",
+      "stars": 12,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 10
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 12
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -3323,7 +4083,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3331,6 +4091,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
@@ -3341,9 +4105,9 @@
       "id": 1469131661,
       "name": "kry-vex-gta/XBOX-Inspector",
       "stars": 12,
-      "forks": 1,
+      "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3352,9 +4116,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 12
         }
       ],
-      "delta": 2,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3363,7 +4131,7 @@
       "stars": 12,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3371,30 +4139,14 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 12
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 12
         }
       ],
       "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1476848254,
-      "name": "voidgrain/vice-suite",
-      "stars": 12,
-      "forks": 1,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 11
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 12
-        }
-      ],
-      "delta": 1,
       "fork": false
     },
     {
@@ -3403,7 +4155,7 @@
       "stars": 11,
       "forks": 9,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3412,9 +4164,29 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 11
         }
       ],
-      "delta": 1,
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1481916520,
+      "name": "OnlyMoisties/gta6-menu-base",
+      "stars": 11,
+      "forks": 2,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -3423,7 +4195,7 @@
       "stars": 11,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3431,6 +4203,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 11
         }
       ],
@@ -3443,7 +4219,7 @@
       "stars": 11,
       "forks": 5,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3451,30 +4227,14 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 11
         }
       ],
       "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1473866926,
-      "name": "deFIATer/GTA6-PS5-Web-Trainer",
-      "stars": 11,
-      "forks": 1,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 10
-        },
-        {
-          "date": "2026-12-02T16:27:35+00:00",
-          "stars": 11
-        }
-      ],
-      "delta": 1,
       "fork": false
     },
     {
@@ -3483,7 +4243,7 @@
       "stars": 11,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3492,9 +4252,33 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 11
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1478951596,
+      "name": "khangbuiquoc203/vicecut",
+      "stars": 11,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": 2,
       "fork": false
     },
     {
@@ -3503,7 +4287,7 @@
       "stars": 11,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3511,6 +4295,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 11
         }
       ],
@@ -3523,7 +4311,7 @@
       "stars": 11,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3532,9 +4320,29 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 11
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 11
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1479275016,
+      "name": "re4re43/GTAVIAR",
+      "stars": 11,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 11
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -3543,14 +4351,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3559,14 +4371,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3575,14 +4391,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3591,14 +4411,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3607,7 +4431,7 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3615,6 +4439,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 10
         }
       ],
@@ -3627,14 +4455,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3643,7 +4475,7 @@
       "stars": 10,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3651,6 +4483,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 10
         }
       ],
@@ -3663,14 +4499,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3679,14 +4519,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3695,14 +4539,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3711,14 +4559,42 @@
       "stars": 10,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1471187010,
+      "name": "LilBigJP/ztrx-ps5-save-import",
+      "stars": 10,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": 1,
       "fork": false
     },
     {
@@ -3727,7 +4603,7 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3735,6 +4611,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 10
         }
       ],
@@ -3747,14 +4627,38 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1472975364,
+      "name": "OnlyMoisties/basic-menu-src",
+      "stars": 10,
+      "forks": 4,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 8
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": 2,
       "fork": false
     },
     {
@@ -3763,14 +4667,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3779,14 +4687,18 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3795,7 +4707,7 @@
       "stars": 10,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3804,9 +4716,53 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 10
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1470622656,
+      "name": "shadshuvo/GanduTheftAutoVi",
+      "stars": 10,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 10
+        }
+      ],
+      "delta": 1,
+      "fork": false
+    },
+    {
+      "id": 1470850966,
+      "name": "AhmetQara/chiaki-ng-kbm",
+      "stars": 9,
+      "forks": 1,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 9
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -3815,7 +4771,7 @@
       "stars": 9,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3824,25 +4780,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 9
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1471187010,
-      "name": "LilBigJP/ztrx-ps5-save-import",
-      "stars": 9,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 9
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -3854,8 +4794,8 @@
       "name": "LoverCatys/ruff-lab",
       "stars": 9,
       "forks": 2,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "status": "legal restriction",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3866,7 +4806,7 @@
           "stars": 9
         }
       ],
-      "delta": 0,
+      "delta": null,
       "fork": false
     },
     {
@@ -3875,7 +4815,7 @@
       "stars": 9,
       "forks": 4,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3883,6 +4823,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -3895,7 +4839,7 @@
       "stars": 9,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3903,6 +4847,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -3915,7 +4863,7 @@
       "stars": 9,
       "forks": 7,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3923,6 +4871,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -3935,7 +4887,7 @@
       "stars": 9,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3943,6 +4895,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -3955,7 +4911,7 @@
       "stars": 9,
       "forks": 9,
       "status": "archived",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3964,25 +4920,13 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 9
-        }
-      ],
-      "delta": 1,
-      "fork": false
-    },
-    {
-      "id": 1478951596,
-      "name": "khangbuiquoc203/vicecut",
-      "stars": 9,
-      "forks": 3,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
+        },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
-      "delta": null,
+      "delta": 0,
       "fork": false
     },
     {
@@ -3991,7 +4935,7 @@
       "stars": 9,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -3999,6 +4943,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -4011,7 +4959,7 @@
       "stars": 9,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4020,25 +4968,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 9
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1470622656,
-      "name": "shadshuvo/GanduTheftAutoVi",
-      "stars": 9,
-      "forks": 3,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 9
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 9
         }
       ],
@@ -4051,7 +4983,7 @@
       "stars": 9,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4060,9 +4992,29 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 9
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 9
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1478483229,
+      "name": "0x000NULL/vicehook",
+      "stars": 8,
+      "forks": 3,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 8
+        }
+      ],
+      "delta": null,
       "fork": false
     },
     {
@@ -4071,7 +5023,7 @@
       "stars": 8,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4080,21 +5032,25 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 8
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 8
         }
       ],
       "delta": 0,
       "fork": false
     },
     {
-      "id": 1472975364,
-      "name": "OnlyMoisties/basic-menu-src",
+      "id": 1472206662,
+      "name": "NotHGM/gta6-hash-database",
       "stars": 8,
-      "forks": 4,
+      "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 8
         }
       ],
@@ -4107,7 +5063,7 @@
       "stars": 8,
       "forks": 6,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4115,6 +5071,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 8
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 8
         }
       ],
@@ -4127,7 +5087,7 @@
       "stars": 8,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4135,6 +5095,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 8
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 8
         }
       ],
@@ -4147,7 +5111,7 @@
       "stars": 8,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4155,6 +5119,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 8
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 8
         }
       ],
@@ -4167,7 +5135,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4175,6 +5143,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4187,7 +5159,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4195,6 +5167,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4207,7 +5183,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4215,6 +5191,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4227,7 +5207,7 @@
       "stars": 7,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4235,6 +5215,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4247,7 +5231,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4255,6 +5239,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4267,7 +5255,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4275,6 +5263,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4287,7 +5279,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4295,6 +5287,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4307,7 +5303,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4315,6 +5311,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4327,7 +5327,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4335,6 +5335,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4347,7 +5351,7 @@
       "stars": 7,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4355,6 +5359,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4367,7 +5375,7 @@
       "stars": 7,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4375,6 +5383,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4387,7 +5399,7 @@
       "stars": 7,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4395,6 +5407,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4407,7 +5423,7 @@
       "stars": 7,
       "forks": 2,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4415,6 +5431,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4427,7 +5447,7 @@
       "stars": 7,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4436,25 +5456,9 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 7
-        }
-      ],
-      "delta": 0,
-      "fork": false
-    },
-    {
-      "id": 1347847927,
-      "name": "wiltedauto/GTA6-Trainer---GTA-6-Trainer-2026",
-      "stars": 7,
-      "forks": 0,
-      "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
-      "history": [
-        {
-          "date": "2026-12-01T20:24:07+00:00",
-          "stars": 7
         },
         {
-          "date": "2026-12-02T16:27:35+00:00",
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4467,7 +5471,7 @@
       "stars": 7,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4475,6 +5479,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 7
         }
       ],
@@ -4487,7 +5495,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4495,6 +5503,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4507,7 +5519,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4515,6 +5527,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4527,7 +5543,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4535,6 +5551,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4547,7 +5567,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4555,6 +5575,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4567,7 +5591,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4575,6 +5599,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4587,7 +5615,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4595,6 +5623,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4607,7 +5639,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4615,6 +5647,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4627,7 +5663,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4635,6 +5671,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4647,7 +5687,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4655,6 +5695,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4667,7 +5711,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4675,6 +5719,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4687,7 +5735,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4695,6 +5743,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4707,7 +5759,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4715,6 +5767,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4727,7 +5783,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4735,6 +5791,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4747,7 +5807,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4755,6 +5815,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4767,7 +5831,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4775,6 +5839,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4787,7 +5855,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4795,6 +5863,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4807,7 +5879,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4815,6 +5887,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4827,7 +5903,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4835,6 +5911,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4847,7 +5927,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4855,6 +5935,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4867,7 +5951,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4875,6 +5959,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4887,7 +5975,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4895,6 +5983,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4907,7 +5999,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4915,6 +6007,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4927,7 +6023,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4935,6 +6031,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4947,7 +6047,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4955,6 +6055,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4967,7 +6071,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4975,6 +6079,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -4987,7 +6095,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -4995,6 +6103,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5007,7 +6119,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5015,6 +6127,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5027,7 +6143,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5035,6 +6151,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5047,7 +6167,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5055,6 +6175,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5067,7 +6191,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5075,6 +6199,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5087,7 +6215,7 @@
       "stars": 6,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5095,6 +6223,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5107,7 +6239,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5115,6 +6247,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5127,7 +6263,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5135,6 +6271,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5147,7 +6287,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5155,6 +6295,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5167,7 +6311,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5175,6 +6319,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5187,7 +6335,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5195,6 +6343,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5207,7 +6359,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5215,6 +6367,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 6
         }
       ],
@@ -5227,7 +6383,7 @@
       "stars": 6,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5236,9 +6392,37 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 6
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 6
         }
       ],
       "delta": 0,
+      "fork": false
+    },
+    {
+      "id": 1347847927,
+      "name": "wiltedauto/GTA6-Trainer---GTA-6-Trainer-2026",
+      "stars": 6,
+      "forks": 0,
+      "status": "public",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T20:24:07+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-02T16:27:35+00:00",
+          "stars": 7
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 6
+        }
+      ],
+      "delta": -1,
       "fork": false
     },
     {
@@ -5247,7 +6431,7 @@
       "stars": 5,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5255,6 +6439,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 5
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 5
         }
       ],
@@ -5267,7 +6455,7 @@
       "stars": 5,
       "forks": 0,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5275,6 +6463,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 5
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 5
         }
       ],
@@ -5287,7 +6479,7 @@
       "stars": 5,
       "forks": 3,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5295,6 +6487,10 @@
         },
         {
           "date": "2026-12-02T16:27:35+00:00",
+          "stars": 5
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
           "stars": 5
         }
       ],
@@ -5307,7 +6503,7 @@
       "stars": 5,
       "forks": 1,
       "status": "public",
-      "checkedAt": "2026-12-02T16:27:35+00:00",
+      "checkedAt": "2026-12-03T18:30:34+00:00",
       "history": [
         {
           "date": "2026-12-01T20:24:07+00:00",
@@ -5316,6 +6512,10 @@
         {
           "date": "2026-12-02T16:27:35+00:00",
           "stars": 5
+        },
+        {
+          "date": "2026-12-03T18:30:34+00:00",
+          "stars": 5
         }
       ],
       "delta": 0,
@@ -5323,6 +6523,76 @@
     }
   ],
   "notices": [
+    {
+      "name": "2026-12-03-take-two-10",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-10.md"
+    },
+    {
+      "name": "2026-12-03-take-two-2",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-2.md"
+    },
+    {
+      "name": "2026-12-03-take-two-3",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-3.md"
+    },
+    {
+      "name": "2026-12-03-take-two-4",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-4.md"
+    },
+    {
+      "name": "2026-12-03-take-two-5",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-5.md"
+    },
+    {
+      "name": "2026-12-03-take-two-6",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-6.md"
+    },
+    {
+      "name": "2026-12-03-take-two-7",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-7.md"
+    },
+    {
+      "name": "2026-12-03-take-two-8",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-8.md"
+    },
+    {
+      "name": "2026-12-03-take-two-9",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-9.md"
+    },
+    {
+      "name": "2026-12-03-take-two",
+      "owner": "Published GitHub DMCA record",
+      "date": "2026-12-03",
+      "count": null,
+      "notice": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md"
+    },
     {
       "name": "2026-12-01-take-two-10",
       "owner": "Published GitHub DMCA record",
