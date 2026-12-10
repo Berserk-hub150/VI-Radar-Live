@@ -1,4 +1,4 @@
-# VI Radar Live — GTA 6 PC Tracker & GitHub Leaderboard
+# VI Radar Live - GTA 6 PC Tracker & GitHub Leaderboard
 
 Independent GTA VI community tracker. Public repository metadata, historic technical benchmarks, and published legal notices. No project code or game downloads are collected or linked.
 
